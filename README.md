@@ -31,8 +31,7 @@ This codebase is partially based on [EMN](https://github.com/HanxunH/Unlearnable
 ## Citation
 If you find our paper/code useful, please cite the following paper:
 ```
-@inproceedings{
-li2026beyond,
+@inproceedings{li2026beyond,
 title={Beyond Feature Disruption: Boundary-Diverting Unlearnable Examples against Linear Probing},
 author={Zhihao Li and Jiale Cai and Gezheng Xu and Ruiyi Fang and Hao Zheng and Ruizhi Pu and Zhong Ji and Charles Ling and Boyu Wang},
 booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
