@@ -1,0 +1,8 @@
+torch==2.7.1
+torchvision==0.22.1
+numpy
+Pillow
+scipy
+scikit-learn
+mlconfig==0.1.8
+tqdm
