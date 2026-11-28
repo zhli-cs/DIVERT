@@ -13,14 +13,13 @@ conda activate your_env_name
 pip install -r requirements.txt
 ```
 
-## Running Experiments
-### Training
+## Training
 - Train DIVERT on CIFAR-10:
 ```
 bash train_cifar10.sh
 ```
 
-### Evaluation
+## Evaluation
 - Evaluate DIVERT on CIFAR-10:
 ```
 bash test_cifar10.sh
